@@ -1,2 +1,4 @@
 get the input from the user
 process the data
+
+ADD AVATHAR
